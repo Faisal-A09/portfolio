@@ -4,6 +4,8 @@ A static portfolio of five training projects, hosted on **GitHub Pages** from th
 
 ## Live URLs
 
+**Home: https://faisal-a09.github.io/portfolio/** (repository `Faisal-A09/portfolio`, Pages source: `main` branch, `/docs` folder)
+
 The URLs are listed in `qr/links.json`, which `tools/make_qr.py` generates from `site.config.json`:
 
 | Page | Path |
